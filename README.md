@@ -41,6 +41,7 @@ Browser widgets for OBS to add more functionality to your stream.
 - [StreamTranslate](https://streamtranslate.live) Adds real-time translated subtitles to your stream through an browser sourse.
 - [TipStreams](https://tipstreams.com/widget/) Free embeddable tip-QR overlay (OBS browser source): one QR for crypto, PayPal, Cash App, Venmo, and Ko-fi. No account, no fees.
 - [Tramevia Dock](https://github.com/Tramevia/Tramevia-Dock) Free, open-source, self-hosted OBS docks and overlays for Twitch, Kick, YouTube and TikTok: unified chat and event feed, one title/category editor for all channels, chat overlay, alerts and viewer counter.
+- [TwirlPick](https://twirlpick.com/) Free spin wheel and giveaway picker you can add as an OBS browser source (transparent with `?bg=none`); giveaway draws come with a proof link viewers can recheck. No sign-up.
 - [Vizz.fm](https://vizz.fm) Browser-based music visualizer with customizable scenes and presets, usable as an OBS browser source.
 
 
