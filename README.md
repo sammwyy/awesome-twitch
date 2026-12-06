@@ -30,7 +30,7 @@ Browser widgets for OBS to add more functionality to your stream.
 - [Fut Overlay](https://futoverlay.com) Browser-source football (soccer) overlay for OBS with live scoreboards, lineups, stats and match events. Free trial available.
 - [Kloot](https://kloot.gg) Browser-based control deck for streamers: fire giveaways, live polls, lower thirds and hype effects from one OBS browser source, controlled from your phone.
 - [Layrs](https://layrs.tv) Free hosted overlay editor for Twitch and Kick: chat with 7TV/BTTV/FFZ emotes and 7TV paints, alerts, goals and a subathon timer, edited live together with your mods. One URL in OBS.
-- [Modly](https://modly.tv/overlays) Lets a streamer and a moderator edit the same OBS overlay live. The mod can put memes on screen, play a video, or update a death counter from their browser. Free for one overlay and one moderator; available in English and Spanish.
+- [Modly](https://modly.tv/tutorials/let-mods-edit-overlay) Lets a moderator queue a reaction clip off-screen and drag it onto the stream from their browser while the streamer plays. Uses one OBS Browser Source. Free for one overlay and one moderator.
 - [OverlayCast](https://overlaycast.com) Browser-source overlays for OBS: chat, alerts, goal bars, timers, polls and chat games, each from one URL that updates when you edit it. Freemium: eight free widgets with a watermark, Pro for the rest.
 - [PixelyChat](https://pixelychat.com) - Merges Twitch, YouTube, TikTok, and Kick chat, follows, subs, gifts, and likes into one browser-source overlay or dock for OBS/Streamlabs, plus neural TTS, live translation, and mod tools.
 - [Poltergeist](https://poltergeist.cc) Real-time overlay control for Twitch, Kick & YouTube streamers and their mods.
