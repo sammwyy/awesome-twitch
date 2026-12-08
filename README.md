@@ -140,6 +140,7 @@ Section dedicated to the development of integrations, plugins, widgets and strea
 
 > Note: The following section is technical in nature and intended for power users.
 
+- [emote-specs](https://github.com/ImageBranch/emote-specs) Emote and badge upload rules for Twitch, Kick, YouTube, Discord, 7TV, BTTV and FFZ as JSON, with a file checker and a GIF size fitter.
 - [Streamlink](https://github.com/streamlink/streamlink) Streamlink is a CLI utility which pipes video streams from various services into a video player.
 - [tmi.js](https://github.com/tmijs/tmi.js) Javascript library for the Twitch Messaging Interface.
 - [twurple](https://github.com/twurple/twurple) Interact with Twitch's API, chat and subscribe to events via PubSub and EventSub.
