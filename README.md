@@ -124,6 +124,7 @@ Various utilities for your stream that do not fall into a specific category
 - [Voding](https://vod.ing) Browser-based Twitch VoD editor with chat-activity highlight finding, chat overlay rendering and FCPXML export.
 - [Wheel of Item](https://wheelofitem.com) Free spin wheel & gachapon prize machine for streamers — viewers trigger it from chat with !spin, or it auto-spins on Streamlabs/StreamElements/Ko-fi donations.
 - [Xenon](https://xenon-app.com) Dashboard for a spare screen, tablet or phone that controls OBS, Streamer.bot, Twitch and per-app audio, with a Stream Deck style touch grid and RGB lighting. Runs entirely on your machine, no account.
+- [YapCam Teleprompter Dock](https://yapcam.cc/obs-dock) Free teleprompter you add to OBS as a custom browser dock: paste your talking points, scroll at a set words per minute or let it follow your voice, and read beside your scene. Viewers never see it. No account.
 
 ### OBS Plugins
 
