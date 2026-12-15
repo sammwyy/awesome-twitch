@@ -84,6 +84,7 @@ Tools and utilities about emotes.
 - [Emote Tester](https://levi506.net/emote-tester/) App to allow for previewing Twitch and Discord emotes.
 - [EmoteResizer](https://emoteresizer.net) Free toolkit for streamers: resize emotes, sub/bit badges and stickers to exact Twitch, Discord, Kick, Slack, 7TV and YouTube sizes (animated GIFs supported), plus Twitch Bits and subscription revenue calculators. Browser-based, no signup.
 - [EmoteStudio](https://emotestud.io/) Removes the background from any photograph and turns it into a clean emote for Twitch, Discord, Kick, Slack, and YouTube.
+- [emote.tools](https://emote.tools) Free, browser-local resizer for Twitch emotes and badges plus Discord emojis, stickers, and banners, with 28px dark/light chat previews, spec checks, and one-click ZIP export.
 - [Twitch Emote Resizer](https://tma02.github.io/twitch-emote-resizer/) Automatically resize emotes to required sizes.
 - [Twitch Emotes](https://twitchemotes.com/) It allows you to view the emotes of any channel.
 
