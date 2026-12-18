@@ -48,6 +48,7 @@ Browser widgets for OBS to add more functionality to your stream.
 
 Measure the data and analyze the traffic of your streams
 
+- [Twitch & Kick Scraper](https://apify.com/datarelay/twitch-kick-scraper) Export channel profiles with followers and live status, top and category streams, VODs and clips from Twitch and Kick, with alerts when a watched channel goes live. Hosted, paid per row.
 - [TwitchTracker](https://twitchtracker.com/) Track Twitch channels, streams and subscribers along with global statistics.
 
 ### Chat Bots
