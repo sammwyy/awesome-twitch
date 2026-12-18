@@ -133,6 +133,7 @@ Software to start streaming
 - [OBS IRL Control](https://github.com/gleem-gg/obs-irl-control) Open-source OBS plugin for Linux that switches to your offline scene when an IRL stream drops or lags, and back when it recovers. No obs-websocket needed.
 - [SELive](https://streamelements.com/selive) StreamElements integration for OBS.
 - [Tuna](https://obsproject.com/forum/resources/tuna.843/) Show information of the current song playing in your stream.
+- [VocalStack for OBS](https://vocalstack.com/obs-studio-transcription-plugin/) Live captions for your stream: in your scene, behind Twitch's CC button, and on a link where viewers read them translated into up to 10 languages. Open source (GPL-2.0); transcription is a paid cloud service with $5 of free credit.
 
 ### Development
 
