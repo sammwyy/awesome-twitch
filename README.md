@@ -48,6 +48,7 @@ Browser widgets for OBS to add more functionality to your stream.
 
 Measure the data and analyze the traffic of your streams
 
+- [Twitch Channel Stats](https://scrapingrabbit.com/free-tools/twitch-channel-stats) Look up any channel's follower count, partner or affiliate status, join date, and whether it is live now with viewers and game. Free.
 - [TwitchTracker](https://twitchtracker.com/) Track Twitch channels, streams and subscribers along with global statistics.
 
 ### Chat Bots
