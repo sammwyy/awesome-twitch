@@ -49,6 +49,7 @@ Browser widgets for OBS to add more functionality to your stream.
 Measure the data and analyze the traffic of your streams
 
 - [TwitchTracker](https://twitchtracker.com/) Track Twitch channels, streams and subscribers along with global statistics.
+- [StreamerRankings](https://streamerrankings.com) Free viewer stats and rankings for Twitch and Kick channels, with top lists by game and language and channel comparisons.
 
 ### Chat Bots
 
