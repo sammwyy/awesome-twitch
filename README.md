@@ -23,6 +23,7 @@ Browser widgets for OBS to add more functionality to your stream.
 - [All-Chat](https://allch.at) Free, open-source chat overlay that merges Twitch with YouTube, Kick, TikTok, and Discord into a single OBS browser source. Native 7TV/BTTV/FFZ emote support.
 - [Ambiant Pixel Stream Packs](https://ambiantpixel-lab.github.io/obs-stream-background-pixel-art/) Animated pixel art scenes (Starting Soon, BRB, Ending, Just Chatting) with a live HTML browser source where you type your own title. Paid, $8 per theme.
 - [Amuse](https://6klabs.com/amuse) Show information of the current song playing in your stream.
+- [aq studio](https://aq.chat/) Turn prompts or reference images into Twitch chat widgets, animated alerts and overlays with AI. Free previews. Live use starts at $15/month after a two-week trial.
 - [ChatIS](https://chatis.is2511.com/) jChat fork with 7TV integration.
 - [CodingFreaks Chat Overlay](https://twitch-overlays.coding-freaks.com/en/overlays/chat-overlay) Free display-only chat overlay with native 7TV, BTTV and FFZ emotes and six themes. Runs from a single HTML file, so it needs no bot account and no OAuth token.
 - [ControllerOverlay](https://controlleroverlay.com) Shows your PS5, PS4 or Xbox controller on stream, lighting up each button, trigger and stick as you press it. One transparent browser source link. Stock pads are free with an account; skins are a one-time $14.99.
