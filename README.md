@@ -137,6 +137,7 @@ Various utilities for your stream that do not fall into a specific category
 
 Software to start streaming
 
+- [LocalVocal](https://github.com/royshil/obs-localvocal) Open-source OBS plugin that transcribes speech locally with Whisper. It can send closed captions to Twitch, display subtitles in a scene or save them as an SRT file.
 - [Meta G Link Direct](https://github.com/RandyNorthrup/meta-g-link-direct) Uses Ray-Ban Meta (Gen 2) glasses as a live first-person camera source in OBS on Windows, over a Wi-Fi network the glasses host. Free and open source (beta).
 - [OBS IRL Control](https://github.com/gleem-gg/obs-irl-control) Open-source OBS plugin for Linux that switches to your offline scene when an IRL stream drops or lags, and back when it recovers. No obs-websocket needed.
 - [SELive](https://streamelements.com/selive) StreamElements integration for OBS.
