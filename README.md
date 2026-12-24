@@ -81,6 +81,7 @@ Tools and utilities about emotes.
 
 - [Animated Emote Maker](https://animatedemotemaker.com) Turns a picture, or a character designed in the app, into a matching set of animated Twitch and Discord emotes, sub badges and PNGTuber states. 3 free credits, then paid credit packs.
 - [Emote Resizer](https://emoteresize.com) Turns one image into every Twitch, Discord, 7TV/BTTV/FFZ and Slack emote, badge and sticker size. Supports PNG and animated GIF, batch input and auto-compression; runs fully client-side with no upload or signup.
+- [EmoteCut](https://emotecut.com) Free browser-based Twitch, Discord, Kick, 7TV and BTTV emote and badge resizer for 112/56/28px PNGs and GIFs, with batch ZIP export and chat preview.
 - [Emote Tester](https://levi506.net/emote-tester/) App to allow for previewing Twitch and Discord emotes.
 - [EmoteResizer](https://emoteresizer.net) Free toolkit for streamers: resize emotes, sub/bit badges and stickers to exact Twitch, Discord, Kick, Slack, 7TV and YouTube sizes (animated GIFs supported), plus Twitch Bits and subscription revenue calculators. Browser-based, no signup.
 - [EmoteStudio](https://emotestud.io/) Removes the background from any photograph and turns it into a clean emote for Twitch, Discord, Kick, Slack, and YouTube.
