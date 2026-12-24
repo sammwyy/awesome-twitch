@@ -1,6 +1,8 @@
 # Awesome Twitch
 A list of awesome twitch streaming tools
 
+Want to suggest a tool or correct a listing? Read the [contributing guidelines](CONTRIBUTING.md).
+
 ## Index
 
 You can navigate directly to the categories.
