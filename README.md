@@ -67,6 +67,7 @@ Chat bot that brings utilities to your viewers or moderators.
 
 Alternative chat clients that bring more utilities or provide additional support.
 
+- [Calm Chat](https://chromewebstore.google.com/detail/calm-chat-readable-chat-f/gkjgahmigjbjbfbpajfannaaofcobfak) Free, open-source browser extension that makes Twitch and Kick chat easier to read, with still emotes, a slower pace, folded spam and a dyslexia-friendly font. No login.
 - [Chatterino](https://chatterino.com/) A cross-platform chat client.
 - [Chatterino7](https://github.com/SevenTV/chatterino7) A fork of Chatterino that support 7TV.
 - [Chatty](https://chatty.github.io/) Java-based chat client for Twitch.
