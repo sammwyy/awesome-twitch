@@ -32,6 +32,7 @@ Browser widgets for OBS to add more functionality to your stream.
 - [Layrs](https://layrs.tv) Free hosted overlay editor for Twitch and Kick: chat with 7TV/BTTV/FFZ emotes and 7TV paints, alerts, goals and a subathon timer, edited live together with your mods. One URL in OBS.
 - [OverlayCast](https://overlaycast.com) Browser-source overlays for OBS: chat, alerts, goal bars, timers, polls and chat games, each from one URL that updates when you edit it. Freemium: eight free widgets with a watermark, Pro for the rest.
 - [PixelyChat](https://pixelychat.com) - Merges Twitch, YouTube, TikTok, and Kick chat, follows, subs, gifts, and likes into one browser-source overlay or dock for OBS/Streamlabs, plus neural TTS, live translation, and mod tools.
+- [PNGTuber Software](https://pngtubersoftware.com) Free browser-based PNGTuber studio with local mic reactivity, 1–9 expression hotkeys, 2.5D layer bounce, transparent WebM export and a one-link OBS browser source. No sign-up; optional paid AI avatar packs from $6.99.
 - [Poltergeist](https://poltergeist.cc) Real-time overlay control for Twitch, Kick & YouTube streamers and their mods.
 - [Show Emote](https://show-emote.sammwy.com) Allow your viewers to display emotes from chat using !showemote.
 - [showmy.chat](https://showmy.chat/) Instant, themed Twitch chat overlays.
