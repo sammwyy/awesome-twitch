@@ -108,6 +108,7 @@ Various utilities for your stream that do not fall into a specific category
 - [Boltis](https://boltis.app) Free one-hotkey Twitch clip tool. Press a key while live to save the last 60 seconds, then edit to vertical with captions, cuts and overlays for TikTok and Shorts. You pick the moment rather than AI. Windows, no watermark.
 - [BubbleFacts](https://bubblefacts.frolic.org) Free, open-source desktop app for music streamers (Mac, Windows, Linux) that shows fact bubbles in OBS about the song you're playing, from StreamerSongList or StreamElements requests.
 - [chat.vote](https://chat.vote/) Create polls and raffles for the chat, let your viewers vote or make suggestions.
+- [ClearFrame Stinger Maker](https://bgrm.video/en/obs-stinger-maker) Browser editor for OBS scene transitions. Exports silent, two-second WebM files with transparency at 720p.
 - [ClipMe](https://clipme.com) AI clip maker for live streams — turns Twitch, Kick and YouTube streams and VODs into captioned vertical shorts, ranking moments by chat activity.
 - [Clips Kitty](https://colingpt9.github.io/clips-studio/) Free open-source clipper that runs on your own PC — turns Twitch, YouTube and Kick VODs into captioned vertical shorts, keeping whoever is speaking centred in the 9:16 crop. No uploads, no subscription, no watermark.
 - [DailySounds](https://dailysounds.org/streamer-sound-effects) Free sound effects for stream alerts, channel point redeems and soundboards. Preview in the browser and download MP3 or WAV without an account; free for monetized streams, credit optional.
