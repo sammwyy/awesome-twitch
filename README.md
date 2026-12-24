@@ -23,6 +23,7 @@ Browser widgets for OBS to add more functionality to your stream.
 - [All-Chat](https://allch.at) Free, open-source chat overlay that merges Twitch with YouTube, Kick, TikTok, and Discord into a single OBS browser source. Native 7TV/BTTV/FFZ emote support.
 - [Ambiant Pixel Stream Packs](https://ambiantpixel-lab.github.io/obs-stream-background-pixel-art/) Animated pixel art scenes (Starting Soon, BRB, Ending, Just Chatting) with a live HTML browser source where you type your own title. Paid, $8 per theme.
 - [Amuse](https://6klabs.com/amuse) Show information of the current song playing in your stream.
+- [aq studio](https://aq.chat/) Creates OBS overlays from text prompts or reference images using AI. Widgets can display Twitch chat and raid alerts. Live use requires a subscription after a two-week trial.
 - [ChatIS](https://chatis.is2511.com/) jChat fork with 7TV integration.
 - [CodingFreaks Chat Overlay](https://twitch-overlays.coding-freaks.com/en/overlays/chat-overlay) Free display-only chat overlay with native 7TV, BTTV and FFZ emotes and six themes. Runs from a single HTML file, so it needs no bot account and no OAuth token.
 - [CommunityGames](https://www.communitygames.io) Viewers join games such as marble races, Plinko and Bingo by typing a keyword in Twitch chat. Games run in an OBS browser source. Paid.
