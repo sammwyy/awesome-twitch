@@ -32,6 +32,8 @@ Browser widgets for OBS to add more functionality to your stream.
 - [ControllerOverlay](https://controlleroverlay.com) Shows your PS5, PS4 or Xbox controller on stream, lighting up each button, trigger and stick as you press it. One transparent browser source link. Stock pads are free with an account; skins are a one-time $14.99.
 - [Facecam PNGTuber](https://www.facecam.ai/pngtuber-maker) Free PNGTuber maker in the browser that talks when you talk, with a one-link transparent OBS browser source. No sign-up.
 - [Fut Overlay](https://futoverlay.com) Browser-source football (soccer) overlay for OBS with live scoreboards, lineups, stats and match events. Free trial available.
+- [Good Puppy Point Widget](https://github.com/wielorzeczownik/stream-good-puppy-point-widget) StreamElements widget that pops a "+1 Good Puppy point" star on screen when chat types `!goodpuppy`, redeems a Channel Points reward or cheers, with a total that carries over between streams. Free and open source.
+- [Guestbook Widget](https://github.com/wielorzeczownik/stream-guestbook-widget) StreamElements widget that opens a book on screen and stamps a signature when a viewer types `!sign` or redeems a Channel Points reward, and counts every visit. Chat replies need your StreamElements JWT token. Free and open source.
 - [Kloot](https://kloot.gg) Browser-based control deck for streamers: fire giveaways, live polls, lower thirds and hype effects from one OBS browser source, controlled from your phone.
 - [Layrs](https://layrs.tv) Free hosted overlay editor for Twitch and Kick: chat with 7TV/BTTV/FFZ emotes and 7TV paints, alerts, goals and a subathon timer, edited live together with your mods. One URL in OBS.
 - [Modly](https://modly.tv/tutorials/let-mods-edit-overlay) Lets a moderator queue a reaction clip off-screen and drag it onto the stream from their browser while the streamer plays. Uses one OBS Browser Source. Free for one overlay and one moderator.
@@ -41,6 +43,7 @@ Browser widgets for OBS to add more functionality to your stream.
 - [Show Emote](https://show-emote.sammwy.com) Allow your viewers to display emotes from chat using !showemote.
 - [showmy.chat](https://showmy.chat/) Instant, themed Twitch chat overlays.
 - [SoundAlerts](https://soundalerts.com/) Allow your viewers to play sounds in your stream with bits.
+- [Stick Widget](https://github.com/wielorzeczownik/stream-stick-widget) StreamElements widget that pulls a 3D voxel stick up from the bottom of the screen when a viewer types `!pull` or redeems a Channel Points reward, in wood, Minecraft style or your own pixel art. Free and open source.
 - [StreamElements](https://streamelements.com/) Varied widget service (Chatbox, donation alert, goals)
 - [Streamlabs](https://streamlabs.com/) Varied widget service (Chatbox, donation alert, goals)
 - [StreamTranslate](https://streamtranslate.live) Adds real-time translated subtitles to your stream through an browser sourse.
