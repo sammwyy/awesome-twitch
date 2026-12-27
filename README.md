@@ -40,6 +40,7 @@ Browser widgets for OBS to add more functionality to your stream.
 - [Poltergeist](https://poltergeist.cc) Real-time overlay control for Twitch, Kick & YouTube streamers and their mods.
 - [Show Emote](https://show-emote.sammwy.com) Allow your viewers to display emotes from chat using !showemote.
 - [showmy.chat](https://showmy.chat/) Instant, themed Twitch chat overlays.
+- [Snow Overlay](https://yorben.me/guides/snow-overlay-obs/) Free transparent OBS browser source with falling snow that piles up along the bottom of the scene. The amount is set in the link. No account or watermark.
 - [SoundAlerts](https://soundalerts.com/) Allow your viewers to play sounds in your stream with bits.
 - [StreamElements](https://streamelements.com/) Varied widget service (Chatbox, donation alert, goals)
 - [Streamlabs](https://streamlabs.com/) Varied widget service (Chatbox, donation alert, goals)
