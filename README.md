@@ -63,6 +63,7 @@ Chat bot that brings utilities to your viewers or moderators.
 - [ByteMate](https://bytemate.me/) Free all-in-one Twitch chat bot and web dashboard with commands, alerts, giveaways, OBS overlays and per-moderator permissions.
 - [CoeBot](https://www.coebot.tv/) Chat bot with moderation, commands, quotes, variables and advanced integration.
 - [Fossabot](https://fossabot.com/) Free chat bot for Twitch, YouTube, Kick and X with commands, timers, moderation and integrations.
+- [Moomu](https://moomu.live/tools/channel-points) Shares a viewer’s loyalty balance across a creator’s Twitch, Kick and YouTube chats. Requires linked accounts and uses Moomu points, separate from Twitch Channel Points.
 - [Moobot](https://moo.bot/) Free chat bot with commands, timers, polls and spam protection, managed from a web dashboard.
 - [Nightbot](https://nightbot.tv/) Bot that allows you to automate your stream's chat with moderation and new features.
 - [StreamElements](https://streamelements.com/) The chat bot with integration with StreamElements. 
