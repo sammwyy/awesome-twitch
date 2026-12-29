@@ -47,6 +47,7 @@ Browser widgets for OBS to add more functionality to your stream.
 - [TipStreams](https://tipstreams.com/widget/) Free embeddable tip-QR overlay (OBS browser source): one QR for crypto, PayPal, Cash App, Venmo, and Ko-fi. No account, no fees.
 - [Tramevia Dock](https://github.com/Tramevia/Tramevia-Dock) Free, open-source, self-hosted OBS docks and overlays for Twitch, Kick, YouTube and TikTok: unified chat and event feed, one title/category editor for all channels, chat overlay, alerts and viewer counter.
 - [Vizz.fm](https://vizz.fm) Browser-based music visualizer with customizable scenes and presets, usable as an OBS browser source.
+- [Voltura Lens](https://voltura.se/lens/) Sends live video from up to two phones to separate OBS Studio browser sources. Free at 720p on direct connections. Higher resolutions require Pro after a trial.
 
 
 ### Analytics
