@@ -65,6 +65,7 @@ Chat bot that brings utilities to your viewers or moderators.
 - [Fossabot](https://fossabot.com/) Free chat bot for Twitch, YouTube, Kick and X with commands, timers, moderation and integrations.
 - [Moobot](https://moo.bot/) Free chat bot with commands, timers, polls and spam protection, managed from a web dashboard.
 - [Nightbot](https://nightbot.tv/) Bot that allows you to automate your stream's chat with moderation and new features.
+- [RungeBot](https://rungebot.app/) Free chat bot that runs on your own Windows or Linux computer, with commands, timers, OBS alerts, song requests and giveaway battles on stream.
 - [StreamElements](https://streamelements.com/) The chat bot with integration with StreamElements. 
 - [Streamlabs](https://streamlabs.com/cloudbot) The chat bot with integration with Streamlabs.
 - [Universal Translator](https://www.universal-translator.io/) Bot that automatically translates chat messages into the streamer's language and back.
